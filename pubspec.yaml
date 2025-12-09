@@ -1,0 +1,28 @@
+name: flutter_application_3
+description: A Flutter stock tracker application.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  provider: ^6.1.5+1
+  fl_chart: ^1.1.1
+  logger: ^2.6.2
+  flutter_spinkit: ^5.2.2
+  shared_preferences: ^2.5.3
+  intl: ^0.17.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
